@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Haozhe Zhao’s academic homepage: LLM, embodied AI, and robotics projects.">
+  <meta name="description" content="Haozhe Zhao’s academic homepage: recursive self-improvement, discovery intelligence, and robotics projects.">
   <title>Haozhe Zhao · Homepage</title>
   <meta name="theme-color" content="#faf8f1">
   <script>
@@ -19,7 +19,9 @@
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; scroll-padding-top:90px; }
     body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; }
-    body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:0; background:radial-gradient(ellipse at 85% 0%,#38305155,transparent 55%),radial-gradient(1px 1px at 15% 20%,#b3b8df88 90%,transparent),radial-gradient(1px 1px at 90% 35%,#b3b8df77 90%,transparent),radial-gradient(1px 1px at 7% 72%,#b3b8df88 90%,transparent),radial-gradient(1px 1px at 82% 80%,#b3b8df77 90%,transparent); }
+    body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:0; background:radial-gradient(1px 1px at 3% 14%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 13% 46%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 19% 88%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 24% 9%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 35% 54%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 42% 27%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 51% 81%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 62% 13%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 76% 69%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 84% 26%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 96% 51%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 94% 92%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 6% 60%,#b3b8df55 70%,transparent),radial-gradient(1px 1px at 88% 57%,#b3b8df55 70%,transparent),radial-gradient(ellipse at 85% 0%,#38305155,transparent 55%),radial-gradient(1px 1px at 15% 20%,#b3b8df88 90%,transparent),radial-gradient(1px 1px at 90% 35%,#b3b8df77 90%,transparent),radial-gradient(1px 1px at 7% 72%,#b3b8df88 90%,transparent),radial-gradient(1px 1px at 82% 80%,#b3b8df77 90%,transparent); }
+    #research dt { font-weight:650; margin-top:16px; }
+    #research dd { margin:4px 0 0; color:var(--muted); }
     [data-theme="dark"] body::before { opacity:1; }
     a { color:var(--accent); text-decoration:none; text-underline-offset:4px; }
     a:hover { text-decoration:underline; }
@@ -53,7 +55,7 @@
     h2 { font-size:23px; line-height:1.35; letter-spacing:-.025em; margin:0; }
     h3 { font-size:16px; line-height:1.5; margin:0 0 6px; font-weight:650; }
     .hero { padding:0 0 34px; border-bottom:1px solid var(--line); }
-    .eyebrow { font-size:10px; letter-spacing:.14em; font-weight:650; color:var(--accent); margin:0 0 15px; }
+    .eyebrow { text-transform:uppercase; font-size:10px; letter-spacing:.14em; font-weight:650; color:var(--accent); margin:0 0 15px; }
     .identity { color:var(--muted); font-size:13px; line-height:1.65; margin-bottom:26px; }
     .lead { margin:0 0 15px; }
     .links { display:flex; flex-wrap:wrap; gap:20px; font-size:12px; margin-top:21px; }
@@ -104,7 +106,7 @@
       <div class="portrait"><strong>HZ</strong><img src="avatar.jpg" alt="Portrait of Haozhe Zhao" onload="this.previousElementSibling.hidden=true" onerror="this.remove()"></div>
       <div class="profile-details">
         <p class="profile-name" data-zh="赵浩喆" data-en="Haozhe Zhao">Haozhe Zhao</p>
-        <p class="profile-subtitle">LLM · Embodied AI · Robotics</p>
+        <p class="profile-subtitle" data-zh="递归自改进 · 发现智能" data-en="RSI · Discovery Intelligence">RSI · Discovery Intelligence</p>
         <div class="profile-meta">
           <p data-zh="复旦大学 · 本科生" data-en="Fudan University · Undergraduate">Fudan University · Undergraduate</p>
           <small data-zh="即将入学北京大学直博" data-en="Incoming PhD student at Peking University">Incoming PhD student at Peking University</small>
@@ -116,11 +118,12 @@
 
     <div class="hero" id="about">
       <div>
-        <p class="eyebrow">LLM · EMBODIED AI · ROBOTICS</p>
+        
+        <p class="eyebrow" data-zh="胶片摄影 · 足球 · 保龄球" data-en="Film photography · Football · Bowling">Film photography · Football · Bowling</p>
         <h1 data-zh="赵浩喆" data-en="Haozhe Zhao">Haozhe Zhao</h1>
         <p class="identity" data-zh="复旦大学本科生 · 即将入学北京大学直博" data-en="Undergraduate at Fudan University · Incoming direct-entry PhD student at Peking University">Undergraduate at Fudan University · Incoming direct-entry PhD student at Peking University</p>
         <p class="lead"><span data-zh="我目前是复旦大学大四学生，即将进入北京大学攻读博士学位，导师为" data-en="I am a final-year undergraduate at Fudan University and will pursue a direct-entry PhD at Peking University under ">I am a final-year undergraduate at Fudan University and will pursue a direct-entry PhD at Peking University under </span><a href="https://yangling0818.github.io/" target="_blank" rel="noopener noreferrer" data-zh="杨灵老师" data-en="Prof. Ling Yang">Prof. Ling Yang</a><span data-zh="。" data-en=".">.</span></p>
-        <p class="lead" data-zh="我的研究兴趣是 LLM。此前，我独立开发了自然语言驱动的人形机器人动作生成与控制框架，也与合作者共同完成了基于 UWB 和 UKF 的多机器人定位项目。这些经历让我持续关注智能模型如何与真实物理系统交互。" data-en="My research interest is LLM. Previously, I independently developed a natural-language-driven humanoid motion generation and control framework and collaborated on a UWB- and UKF-based multi-robot localization project. These experiences have shaped my interest in how intelligent models interact with physical systems.">My research interest is LLM. Previously, I independently developed a natural-language-driven humanoid motion generation and control framework and collaborated on a UWB- and UKF-based multi-robot localization project. These experiences have shaped my interest in how intelligent models interact with physical systems.</p>
+        <p class="lead" data-zh="我目前研究递归自改进（RSI）与发现智能。我想理解，智能体如何利用一次实验的结果，改进自己从经验中学习的方式。长远来看，我希望智能体能察觉已有解释的不足，自己提出问题，并设计实验寻找答案。" data-en="I study recursive self-improvement (RSI) and discovery intelligence. I’m interested in how an agent can use the outcome of an experiment to improve the way it learns. In the long run, I’d like to build agents that can spot a gap in an explanation, ask a question of their own, and design an experiment to answer it.">I study recursive self-improvement (RSI) and discovery intelligence. I’m interested in how an agent can use the outcome of an experiment to improve the way it learns. In the long run, I’d like to build agents that can spot a gap in an explanation, ask a question of their own, and design an experiment to answer it.</p>
         <div class="links">
           <a href="mailto:zhaohaozhe86@gmail.com">Email ↗</a>
           <a href="https://github.com/zhaohaozhe949" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -131,14 +134,14 @@
     </div>
 
     <section id="research">
-      <div class="sectionhead"><h2 data-zh="研究兴趣与项目方向" data-en="Research & project areas">Research & project areas</h2><span class="sectionnote">01 / INTERESTS</span></div>
-      <div class="grid">
-        <article class="card"><span class="num">01 · RESEARCH</span><h3>LLM</h3><p data-zh="即将开展博士研究的主要方向。" data-en="My primary interest for doctoral research.">My primary interest for doctoral research.</p></article>
-        <article class="card"><span class="num">02 · PROJECT</span><h3 data-zh="人形机器人动作生成" data-en="Humanoid motion generation">Humanoid motion generation</h3><p data-zh="在个人项目中探索从自然语言指令到机器人动作生成和跟踪控制的流程。" data-en="An individual project exploring the pipeline from natural-language instructions to robot motion generation and tracking control.">An individual project exploring the pipeline from natural-language instructions to robot motion generation and tracking control.</p></article>
-        <article class="card"><span class="num">03 · PROJECT</span><h3 data-zh="多机器人定位" data-en="Multi-robot localization">Multi-robot localization</h3><p data-zh="在合作项目中融合 UWB 测距与 UKF，改善多移动机器人的相对定位。" data-en="A collaborative project using UWB ranging and UKF fusion to improve relative localization among mobile robots.">A collaborative project using UWB ranging and UKF fusion to improve relative localization among mobile robots.</p></article>
-      </div>
+      <h2 data-zh="研究方向" data-en="Research interests">Research interests</h2>
+      <dl>
+        <dt data-zh="递归自改进" data-en="Recursive self-improvement">Recursive self-improvement</dt>
+        <dd data-zh="当一种策略失效时，智能体该如何调整获取经验的方式，又该怎样评估下一次尝试？" data-en="When a strategy fails, what should an agent change about how it gathers experience or evaluates its next attempt?">When a strategy fails, what should an agent change about how it gathers experience or evaluates its next attempt?</dd>
+        <dt data-zh="发现智能" data-en="Discovery intelligence">Discovery intelligence</dt>
+        <dd data-zh="面对同一现象的两种合理解释，智能体怎样选择一个能区分它们的实验？" data-en="Given two plausible explanations for an observation, how can an agent choose a test that tells them apart?">Given two plausible explanations for an observation, how can an agent choose a test that tells them apart?</dd>
+      </dl>
     </section>
-
 
     <section id="work">
       <div class="sectionhead"><h2 data-zh="精选项目" data-en="Selected projects">Selected projects</h2><span class="sectionnote">02 / PROJECTS</span></div>
