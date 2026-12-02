@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Haozhe Zhao’s academic homepage: recursive self-improvement, discovery intelligence, and robotics projects.">
   <title>Haozhe Zhao · Homepage</title>
-  <meta name="theme-color" content="#faf8f1">
+  <meta name="theme-color" content="#d1e9fa">
   <script>
     (() => {
       let saved;
@@ -14,7 +14,7 @@
     })();
   </script>
   <style>
-    :root { color-scheme:light; --bg:#faf8f1; --paper:#fffefb; --ink:#28261f; --muted:#716d62; --line:#e5e0d4; --accent:#856325; --pale:#f0eadb; --header:#faf8f1ed; --max:960px; }
+    :root { color-scheme:light; --bg:#d1e9fa; --paper:#fffefb; --ink:#28261f; --muted:#716d62; --line:#e5e0d4; --accent:#856325; --pale:#f0eadb; --header:#d1e9fade; --max:960px; }
     :root[data-theme="dark"] { color-scheme:dark; --bg:#10121b; --paper:#191c29; --ink:#edeef5; --muted:#a5a9bd; --line:#303446; --accent:#c5b8f3; --pale:#24273b; --header:#10121bed; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; scroll-padding-top:90px; }
@@ -71,6 +71,12 @@
     .item:first-child { padding-top:0; }
     .item:last-child { border-bottom:0; padding-bottom:0; }
     .date { color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; }
+    :root:not([data-theme="dark"]) #work {
+      --paper:rgba(239, 248, 255, .45);
+      --line:rgba(99, 145, 177, .26);
+      --pale:#d6e8f4;
+      --muted:#495f70;
+    }
     #work .item { display:block; padding:22px; margin-bottom:14px; border:1px solid var(--line); border-radius:9px; background:var(--paper); }
     #work .date { display:block; font-size:10px; color:var(--accent); margin-bottom:7px; letter-spacing:.06em; }
     .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
@@ -83,8 +89,9 @@
     @media(max-width:800px) { .page-layout { grid-template-columns:170px minmax(0,1fr); gap:32px; } .portrait { width:160px; } .brand { font-size:13px; } .navlinks { gap:12px; } h1 { font-size:34px; } .card,.item { grid-template-columns:85px minmax(0,1fr); } }
     @media(max-width:620px) { .wrap { width:calc(100% - 36px); } .nav { flex-wrap:wrap; padding:12px 0; gap:9px; } .navlinks { width:100%; justify-content:space-between; gap:8px; } .page-layout { display:block; padding-top:28px; } .profile { position:static; display:grid; grid-template-columns:100px 1fr; gap:20px; padding-bottom:27px; margin-bottom:30px; border-bottom:1px solid var(--line); } .portrait { width:100px; aspect-ratio:4/5; } .profile-name { margin:0 0 3px; font-size:19px; } .profile-subtitle { margin-bottom:8px; } .profile-meta { padding:0; border:0; font-size:11px; } .profile-links { margin-top:7px; gap:1px; font-size:11px; } h1 { font-size:35px; } .contact { display:block; } .contact .button { margin-top:16px; } .sectionnote { display:none; } .card,.item { grid-template-columns:76px minmax(0,1fr); } }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    :root:not([data-theme="dark"]) .topbar { border-bottom-color:rgba(82, 119, 147, .12); }
     :root:not([data-theme="dark"]) body {
-      background: linear-gradient(180deg, #c2e3f6 0%, #e4f3f8 54%, #f1f9f7 64%, #b6dcdf 65%, #cce9eb 74%, #a5d0da 100%) fixed;
+      background: linear-gradient(180deg, #d1e9fa 0%, #e4f1fb 50%, #f5faff 100%) fixed;
     }
     [data-theme="dark"] body { background:linear-gradient(155deg,#111321,#202038 48%,#0d1320 100%) fixed; }
     .school { display:flex; align-items:center; gap:10px; color:var(--ink); line-height:1.45; }
@@ -209,7 +216,7 @@
       const label = language === 'zh' ? (dark ? '切换为浅色模式' : '切换为深色模式') : (dark ? 'Switch to light mode' : 'Switch to dark mode');
       themeButton.setAttribute('aria-label', label);
       themeButton.title = label;
-      document.querySelector('meta[name="theme-color"]').content = dark ? '#10121b' : '#faf8f1';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#10121b' : '#d1e9fa';
     }
     themeButton.addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
